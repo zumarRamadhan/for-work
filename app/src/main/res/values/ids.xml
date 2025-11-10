@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnTutup" type="id" />
+    <item name="btnDaftar" type="id" />
+    <item name="btnMasuk" type="id" />
+    <item name="inputPassword" type="id" />
+    <item name="inputNIM" type="id" />
+</resources>
